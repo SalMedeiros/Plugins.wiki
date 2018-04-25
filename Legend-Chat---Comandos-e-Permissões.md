@@ -1,13 +1,13 @@
 **# Permissões: **
-* legendchat.channel.-channel-.chat	Permission to read and write in the channel
-* legendchat.channel.-channel-.focus	Permission to focus (/ch) in the channel
-* legendchat.channel.-channel-.free	Permission to bypass message cost in the channel
-* legendchat.channel.-channel-.nodelay	Permission to send messages without delay in the channel
-* legendchat.channel.-channel-.blockwrite	Permission to block writing in the channel
-* legendchat.channel.-channel-.blockmute	Permission to block muting the channel (NEW - V1.1.2)
+* legendchat.channel.-channel-.chat	     * Permission to read and write in the channel
+* legendchat.channel.-channel-.focus	     * Permission to focus (/ch) in the channel
+* legendchat.channel.-channel-.free	      * Permission to bypass message cost in the channel
+* legendchat.channel.-channel-.nodelay   	* Permission to send messages without delay in the channel
+* legendchat.channel.-channel-.blockwrite	  * Permission to block writing in the channel
+* legendchat.channel.-channel-.blockmute	  * Permission to block muting the channel (NEW - V1.1.2)
 * legendchat.tempchannel.manager	Permission to create and delete temporary channels
-* legendchat.tempchannel.color	Permissions to change your temporary channel color
-* legendchat.tempchannel.user	Permission to join and leave temporary channels
+* legendchat.tempchannel.color	*      Permissions to change your temporary channel color
+* legendchat.tempchannel.user   	Permission to join and leave temporary channels
 * legendchat.color.<color>	Permission to use certain colors or formats in channels
 * legendchat.color.allcolors	Permission to all colors in channels
 * legendchat.color.allformats	Permission to use all formats in channels
